@@ -1,0 +1,28 @@
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  outputs_dir: "outputs"
+
+datasets:
+  traffic:
+    file_glob: "*traffic*.*csv"
+    state_col: "State"
+    lat_col: "Start_Lat"
+    lon_col: "Start_Lng"
+    severity_col: "Severity"
+    starttime_col: "Start_Time"
+  stations:
+    file_glob: "*fuel*station*.*csv"
+    state_col: "State"
+    lat_col: "Latitude"
+    lon_col: "Longitude"
+    fuel_type_col: "Fuel Type"
+
+analysis:
+  state_filter: "TX"
+  k_clusters: 25
+  grid_km: 10
+  max_demand_points: 50000
+
+evaluation:
+  coverage_radius_km: 8

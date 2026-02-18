@@ -1,0 +1,17 @@
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user/
+*.Rproj
+*.log
+
+# renv
+renv/library/
+renv/python/
+renv/staging/
+
+# Outputs
+outputs/
+reports/*.html
+reports/*.pdf
