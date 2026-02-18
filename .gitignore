@@ -1,17 +1,27 @@
+# macOS
+.DS_Store
+
 # R / RStudio
 .Rhistory
 .RData
 .Ruserdata
-*.Rproj.user/
 *.Rproj
-*.log
+.Rproj.user/
 
-# renv
+# renv (keep lockfile + activate, ignore library/cache)
 renv/library/
-renv/python/
 renv/staging/
+renv/python/
+renv/local/
+renv/.cache/
 
-# Outputs
+# Outputs (generated)
 outputs/
 reports/*.html
 reports/*.pdf
+
+# Data (raw downloads should not be committed)
+data/raw/
+
+# Misc
+*.log
